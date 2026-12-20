@@ -1,75 +1,60 @@
-# React + TypeScript + Vite
+# Portfólio | Davi Silva
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Meu portfólio pessoal, desenvolvido para apresentar minha trajetória, tecnologias e projetos. Sou estudante de Análise e Desenvolvimento de Sistemas na UFRN, com base em front-end e foco em back-end com Java e Spring.
 
-Currently, two official plugins are available:
+🔗 **Acesse:** https://portfolio-uqdavi.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Prévia do portfólio](docs/preview.png)
 
-## React Compiler
+## Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React 19](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Vite](https://vite.dev/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [React Icons](https://react-icons.github.io/react-icons/)
 
-## Expanding the ESLint configuration
+## Como rodar localmente
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Pré-requisito: Node.js 20.19 ou superior.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+```bash
+# clonar o repositório
+git clone https://github.com/uqdavi/portfolio.git
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+# entrar na pasta
+cd portfolio
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# instalar as dependências
+npm install
 
+# iniciar o servidor de desenvolvimento
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+O site abre em `http://localhost:5173`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Para gerar a versão de produção:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
+```
+
+## Estrutura do projeto
 
 ```
+src/
+├── components/   # peças reutilizáveis (Navbar, ProjectCard, SkillMarquee...)
+├── sections/     # seções da página (Hero, About, Skills, Projects...)
+├── data/         # dados em arrays (projetos, skills, cursos)
+├── types/        # tipos do TypeScript
+├── App.tsx
+├── main.tsx
+└── index.css     # tema do Tailwind e animações
+```
+
+## Contato
+
+- GitHub: [@uqdavi](https://github.com/uqdavi)
+- LinkedIn: [Davi Silva](https://www.linkedin.com/in/davi-silva-6150a6333/)
+- E-mail: developer.davisilva@gmail.com
