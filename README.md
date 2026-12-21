@@ -34,12 +34,6 @@ npm run dev
 
 O site abre em `http://localhost:5173`.
 
-Para gerar a versão de produção:
-
-```bash
-npm run build
-```
-
 ## Estrutura do projeto
 
 ```

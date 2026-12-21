@@ -19,6 +19,7 @@ export type Project = {
   technologies: string[]
   repoUrl: string
   liveUrl?: string
+  vibecoded?: boolean
 }
 
 export type Education = {

@@ -2,12 +2,15 @@ function Hero() {
   return (
     <section
       id="inicio"
-      className="relative overflow-hidden bg-linear-to-b from-slate-950 via-blue-950/30 to-slate-950"
+      className="relative overflow-hidden bg-linear-to-b from-slate-900 via-blue-950/30 to-slate-900"
     >
       {/* Camadas de fundo (decorativas) */}
       <div className="bg-grid pointer-events-none absolute inset-0" />
       <div className="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-blue-500/20 blur-3xl" />
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-blue-400/10 blur-3xl" />
+      <div className="pointer-events-none absolute -right-32 bottom-24 h-96 w-96 rounded-full bg-blue-400/10 blur-3xl" />
+
+      {/* Transição suave para a próxima seção */}
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-64 bg-linear-to-b from-transparent to-slate-900" />
 
       {/* Conteúdo */}
       <div className="relative mx-auto flex min-h-screen max-w-5xl flex-col-reverse items-center justify-center gap-12 px-6 py-24 md:flex-row md:justify-between">
