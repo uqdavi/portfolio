@@ -11,13 +11,14 @@ import {
   SiNextdotjs,
   SiNodedotjs,
   SiPostgresql,
-  SiPostman,
+  SiInsomnia,
   SiReact,
   SiSpringboot,
   SiTailwindcss,
   SiTypescript,
   SiVite,
-  SiCplusplus
+  SiCplusplus,
+  SiDocker
 } from 'react-icons/si'
 
 export const skillCategories: SkillCategory[] = [
@@ -53,7 +54,8 @@ export const skillCategories: SkillCategory[] = [
       { name: 'VSCode', icon: VscVscode, color: '#2F9AE0' },
       { name: 'IntelliJ', icon: SiIntellijidea, color: '#FE315D' },
       { name: 'Figma', icon: SiFigma, color: '#F24E1E' },
-      { name: 'Postman', icon: SiPostman, color: '#FF6C37' },
+      { name: 'Insomnia', icon: SiInsomnia, color: '#4000BF' },
+      { name: 'Docker', icon: SiDocker, color: '#6172FF', studying: true },
     ],
   },
 ]
