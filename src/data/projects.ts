@@ -5,7 +5,7 @@ export const projects: Project[] = [
     title: 'Portfolio Api',
     description:
       'API REST desenvolvida com Spring Boot para armazenar e servir os projetos exibidos neste portfólio usando um banco PostgreSQL. Foi criada com foco em estudo. Por usar planos gratuitos de hospedagem, a primeira requisição pode demorar cerca de um minuto para responder.',
-    image: '/projects/tabela-de-validades.png',
+    image: '/projects/portfolio-api.png',
     technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker'],
     repoUrl: 'https://github.com/uqdavi/portfolio-api',
     liveUrl: 'https://portfolio-api-1hcr.onrender.com/api/projects',
