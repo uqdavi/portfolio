@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import { FaCheck, FaEnvelope, FaGithub, FaLinkedin, FaRegCopy } from 'react-icons/fa6'
+import { FaFileLines } from 'react-icons/fa6'
+import { RESUME_URL } from '../data/links'
 import SectionTitle from '../components/SectionTitle'
 
 const EMAIL = 'developer.davisilva@gmail.com'
@@ -30,6 +32,15 @@ function Contact() {
       <p className="mt-4 font-code text-sm text-blue-300">{EMAIL}</p>
 
       <div className="mt-8 flex flex-wrap gap-4">
+        <a
+        href={RESUME_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center gap-2 rounded-lg border border-blue-400/60 px-6 py-3 font-medium text-blue-300 transition-colors hover:border-blue-300 hover:text-white"
+      >
+        <FaFileLines />
+        Ver currículo
+      </a>
         <a
           href={GMAIL_URL}
           target="_blank"

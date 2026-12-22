@@ -1,3 +1,6 @@
+import { FaFileLines } from 'react-icons/fa6'
+import { RESUME_URL } from '../data/links'
+
 function Hero() {
   return (
     <section
@@ -32,12 +35,21 @@ function Hero() {
             para o back-end, construindo APIs e aprendendo na prática com Java.
           </p>
 
-          <div className="mt-8 flex justify-center gap-4 motion-safe:animate-fade-up motion-safe:[animation-delay:400ms] md:justify-start">
+          <div className="mt-8 flex flex-wrap justify-center gap-4 motion-safe:animate-fade-up motion-safe:[animation-delay:400ms] md:justify-start">
             <a
               href="#projetos"
               className="rounded-lg bg-blue-500 px-6 py-3 font-medium text-white transition-colors hover:bg-blue-600"
             >
               Ver projetos
+            </a>
+            <a
+              href={RESUME_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-lg border border-blue-400/60 px-6 py-3 font-medium text-blue-300 transition-colors hover:border-blue-300 hover:text-white"
+            >
+              <FaFileLines />
+              Currículo
             </a>
             <a
               href="#contato"
